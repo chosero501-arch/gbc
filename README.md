@@ -6,6 +6,7 @@
 
 | ゲーム | ジャンル | 内容 | ROM |
 |---|---|---|---|
+| [血のクリスマス リファイン版](https://chosero501-arch.github.io/gbc/chi-no-xmas-refine/) | アクション | グラフィックを一新。サンタとカップルの顔が、戦いにあわせて変わる。全5ステージ。 | [`chi-no-xmas-refine.gbc`](chi-no-xmas-refine/chi-no-xmas-refine.gbc) |
 | [黒尾峠 スノードリフト](https://chosero501-arch.github.io/gbc/kuroo-drift/) | ドリフトレース | 岡山から鳥取へ、本物の地図から作った雪の峠道をドリフトで駆けおりる。ミサイルとリプレイつき。 | [`kuroo-drift.gbc`](kuroo-drift/kuroo-drift.gbc) |
 | [血のクリスマス](https://chosero501-arch.github.io/gbc/chi-no-xmas/) | アクション | イブに働くサンタが、イチャつくカップルを成敗して回るドタバタ活劇。全5ステージ。 | [`chi-no-xmas.gbc`](chi-no-xmas/chi-no-xmas.gbc) |
 | [鳥取砂丘グランプリ](https://chosero501-arch.github.io/gbc/sakyu-gp/) | レース | 砂丘をぶっ飛ばす、ハイスピード未来レース。全5コース。 | [`sakyu-gp.gbc`](sakyu-gp/sakyu-gp.gbc) |
