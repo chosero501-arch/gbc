@@ -117,4 +117,16 @@ document.addEventListener('visibilitychange',()=>{if(!ac)return;running=!documen
 document.addEventListener('contextmenu',v=>v.preventDefault());
 addEventListener('touchend',()=>{if(ac&&ac.state!=='running'&&!document.hidden)ac.resume()});
 }
-</script></body></html>
+</script><style>html,body{touch-action:none;overscroll-behavior:none}#bar a,#bar button,#go{touch-action:manipulation}#pad,#pad *{touch-action:none}html.z,.z body,.z #shell,.z #bezel,.z #bezel *{touch-action:pinch-zoom!important}</style>
+<script>
+{ // iPhoneの まちがい拡大(2本指・連打)をふせぐ。もう拡大されている時は、ゲーム画面の上で つまんで戻せる
+const big=()=>window.visualViewport&&visualViewport.scale>1.02,stop=v=>{if(v.cancelable)v.preventDefault()},pad=document.getElementById('pad');
+for(const t of['touchstart','touchmove','touchend'])pad.addEventListener(t,stop,{passive:false});
+for(const t of['gesturestart','gesturechange'])document.addEventListener(t,v=>{if(!big()||pad.contains(v.target))stop(v)},{passive:false});
+document.addEventListener('touchmove',v=>{if(v.touches.length>1&&!big())stop(v)},{passive:false});
+document.addEventListener('dblclick',stop);
+if(window.visualViewport)visualViewport.addEventListener('resize',()=>document.documentElement.classList.toggle('z',big()));
+let last=0;document.addEventListener('touchend',v=>{const n=Date.now();if(n-last<350&&!v.target.closest('a,button'))stop(v);last=n},{passive:false});
+}
+</script>
+</body></html>
