@@ -6,6 +6,7 @@
 
 | ゲーム | ジャンル | 内容 | ROM |
 |---|---|---|---|
+| [黒尾峠 スノードリフト](https://chosero501-arch.github.io/gbc/kuroo-drift/) | ドリフトレース | 岡山から鳥取へ、本物の地図から作った雪の峠道をドリフトで駆けおりる。ミサイルとリプレイつき。 | [`kuroo-drift.gbc`](kuroo-drift/kuroo-drift.gbc) |
 | [血のクリスマス](https://chosero501-arch.github.io/gbc/chi-no-xmas/) | アクション | イブに働くサンタが、イチャつくカップルを成敗して回るドタバタ活劇。全5ステージ。 | [`chi-no-xmas.gbc`](chi-no-xmas/chi-no-xmas.gbc) |
 | [鳥取砂丘グランプリ](https://chosero501-arch.github.io/gbc/sakyu-gp/) | レース | 砂丘をぶっ飛ばす、ハイスピード未来レース。全5コース。 | [`sakyu-gp.gbc`](sakyu-gp/sakyu-gp.gbc) |
 | [ほれほれ!吉備の国](https://chosero501-arch.github.io/gbc/kibi-hori/) | サンドボックス | 掘って、作って、建てて、鬼とたたかう。毎回ちがう吉備の国。 | [`kibi-hori.gbc`](kibi-hori/kibi-hori.gbc) |
@@ -23,4 +24,5 @@
 ## 使わせていただいたもの
 - エミュレーター [binjgb](https://github.com/binji/binjgb) (MIT、`licenses/binjgb-LICENSE.txt`)
 - [GBDK-2020](https://github.com/gbdk-2020/gbdk-2020)、[RGBDS](https://github.com/gbdev/rgbds)
+- [国土地理院「地理院地図」](https://maps.gsi.go.jp/)の地図と標高データ(「黒尾峠 スノードリフト」のコースと山なみを、加工して作成)
 - 美咲ゴシック(8x8 日本語フォント)、Dela Gothic One・DotGothic16(SIL OFL)
